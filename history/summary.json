@@ -4,19 +4,18 @@
     "url": "https://filii.be/",
     "icon": "https://icons.duckduckgo.com/ip3/filii.be.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.70%",
-    "uptimeMonth": "99.66%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.65%",
+    "uptimeMonth": "99.65%",
     "uptimeYear": "99.79%",
-    "time": 1067,
+    "time": 1068,
     "timeDay": 607,
     "timeWeek": 1005,
     "timeMonth": 989,
     "timeYear": 1015,
     "dailyMinutesDown": {
-      "2026-09-21": 6,
       "2026-09-22": 27,
       "2026-09-23": 12,
       "2026-09-24": 8,
@@ -73,7 +72,8 @@
       "2026-12-08": 5,
       "2026-12-10": 5,
       "2026-12-11": 10,
-      "2026-12-12": 9
+      "2026-12-12": 9,
+      "2026-12-14": 5
     }
   },
   {
@@ -81,10 +81,10 @@
     "url": "https://ishetfiliikotopen.be/",
     "icon": "https://icons.duckduckgo.com/ip3/ishetfiliikotopen.be.ico",
     "slug": "filiikot",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.94%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "99.93%",
     "uptimeMonth": "99.86%",
     "uptimeYear": "99.79%",
     "time": 2090,
@@ -93,7 +93,6 @@
     "timeMonth": 1851,
     "timeYear": 1991,
     "dailyMinutesDown": {
-      "2026-09-22": 1,
       "2026-09-23": 7,
       "2026-09-24": 3,
       "2026-09-25": 2,
@@ -150,7 +149,8 @@
       "2026-12-08": 1,
       "2026-12-10": 1,
       "2026-12-11": 2,
-      "2026-12-12": 4
+      "2026-12-12": 4,
+      "2026-12-14": 0
     }
   }
 ]
